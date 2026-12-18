@@ -1461,6 +1461,10 @@ section {
   opacity: 1;
 }
 
+.pdf-modal[hidden] {
+    display: none !important;
+}
+
 .pdf-modal {
     display: none;
     position: fixed;

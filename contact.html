@@ -12,11 +12,11 @@
   gtag('config', 'G-TZD9TW4XC4');
 
   function openPDF() {
-    document.getElementById("pdfModal").style.display = "flex";
+    document.getElementById("pdfModal").hidden = false;
 }
 
 function closePDF() {
-    document.getElementById("pdfModal").style.display = "none";
+    document.getElementById("pdfModal").hidden = true;
 }
 
 </script>
@@ -112,11 +112,11 @@ function closePDF() {
                   Vezi certificatul de clasificare
               </a>
 
-              <div id="pdfModal" class="pdf-modal">
-                  <div class="pdf-content">
-                      <button class="pdf-close" onclick="closePDF()">×</button>
-                      <iframe src="assets/img/certificat-clasificare.pdf"></iframe>
-                  </div>
+              <div id="pdfModal" class="pdf-modal" style="display: none;">
+                <div class="pdf-content">
+                  <button class="pdf-close" onclick="closePDF()">×</button>
+                  <iframe src="assets/img/certificat-clasificare.pdf"></iframe>
+                </div>
               </div>
             </div><!-- End Info Item -->
 
