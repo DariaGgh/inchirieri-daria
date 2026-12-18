@@ -10,6 +10,15 @@
   gtag('js', new Date());
 
   gtag('config', 'G-TZD9TW4XC4');
+
+  function openPDF() {
+    document.getElementById("pdfModal").style.display = "flex";
+}
+
+function closePDF() {
+    document.getElementById("pdfModal").style.display = "none";
+}
+
 </script>
   <meta charset="utf-8">
   <meta name="author" content="Daria Gruian">
@@ -99,7 +108,16 @@
               <i class="bi bi-files"></i>
               <h3>Certificat de clasificare</h3>
               <p>Camerele noastre de închiriat sunt clasificate conform legislației în vigoare.</p>
-              <a href="assets/img/certificat-clasificare.pdf" target="_blank" rel="noopener">Vezi certificatul de clasificare</a>
+              <a href="#" onclick="openPDF(); return false;">
+                  Vezi certificatul de clasificare
+              </a>
+
+              <div id="pdfModal" class="pdf-modal">
+                  <div class="pdf-content">
+                      <button class="pdf-close" onclick="closePDF()">×</button>
+                      <iframe src="assets/img/certificat-clasificare.pdf"></iframe>
+                  </div>
+              </div>
             </div><!-- End Info Item -->
 
           </div>
